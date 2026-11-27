@@ -20,10 +20,6 @@ Peach Hour is a minimalist digital clock inspired by Korean café aesthetics, fe
 - JavaScript
 - Google Fonts
 
-## Preview
-
-Coming soon.
-
 ---
 
 Made with ♡
